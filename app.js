@@ -83,7 +83,7 @@ transactionsListElement.onclick = function(event) {
 			totalProfit -= operations[index].cash
 			totalCashElement.innerHTML = `${userBalance}`
 			totalCashProfitElement.innerHTML = `Прибыль: ${totalProfit} ₽`
-		} else if (operations[index].category === 'expense') {
+		} else if (operations[index].category === 'expenses') {
 			userBalance += operations[index].cash
 			totalExpenses += operations[index].cash
 			totalCashElement.innerHTML = `${userBalance}`
