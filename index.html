@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>EXPENSE TRACKER</title>
+		<link rel="icon" href="https://i.pinimg.com/736x/72/2c/b7/722cb7b18ed071bf2a89a45adfde485e.jpg">
+		<link rel="stylesheet" href="./styles/nullstyle.css">
+		<link rel="stylesheet" href="./styles/style.css">
+		<script src="./app.js" defer></script>
+	</head>
+	<body>
+		<div class="container">
+			<header class="header">
+				<h1 class="header__title">Расходы</h1>
+				<p class="header__subtitle">Личный учет без регистрации - данные только у Вас</p>
+			</header>
+			<div class="line"></div>
+			<main class="main">
+				<div class="balance">
+					<input 
+						type="text"
+						placeholder="Ваш текущий баланс, ₽"
+						id="user-balance"
+						class="balance__user"
+					>
+					<button type="button" class="balance__button" id="balance-button">Создать учет дохода/расхода</button>
+				</div>	
+				<section class="expense">
+					<h4 class="expense__title">Новая трата</h4>
+					<div class="expense__wrapper">
+						<div class="amout-wrapper">
+							<label for="amount">Сумма, ₽</label>
+							<input 
+								type="number"
+								placeholder=""
+								id="amount"
+								class="expense__amount"
+							>
+						</div>
+						<div class="category__wrapper">
+							<label for="category ">Категория</label>
+							<select name="category" id="category" class="category__select">
+								<option value="profit">Доход</option>
+								<option value="expenses">Расход</option>
+							</select>
+						</div>
+					</div>
+					<label for="comment">Комментарий</label>
+					<input 
+						type="text"
+						placeholder="Например: зарплата или обед в кафе"
+						id="comment"
+						class="expense__comment"
+					>
+					<button type="button" class="expense__add-button" id="add-button">Добавить</button>
+				</section>
+				<section class="general">
+					<div class="category__wrapper">
+						<label for="category ">Категория</label>
+						<select name="category" id="#" class="category__select">
+							<option value="profit" selected>Доход</option>
+							<option value="expenses">Расход</option>
+						</select>
+					</div>
+					<div class="total-cash">
+						<p class="total-cash__profit">Прибыль: 0 ₽</p>
+						<div class="decoration-line"></div>
+						<p class="total-cash__expenses">Расходы: 0 ₽</p>
+					</div>
+					<div class="total">
+						<h4 class="total__title">Баланс</h4>
+						<p class="total_cash">0 ₽</p>
+					</div>
+				</section>
+			</main>
+			<div class="history">
+				<h4 class="history__title">История транзакций </h4>
+				<ul class="history__list">
+					<!-- <li class="history__item">
+						<p class="history__balance">Сумма, ₽: 7000</p>
+						<p class="history__category">Доход</p>
+						<p class="history__comment">Бензин АИ-100</p>
+						<button class="history__delete">×</button>
+					</li> -->
+				</ul>
+			</div>
+		</div>
+	</body>
+</html>
